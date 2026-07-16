@@ -1,6 +1,8 @@
-# UI Quality Gates
+# UI Quality Gates｜界面质量门禁
 
 一个前端与门禁均无 npm 依赖的可运行 MVP：先展示故意失败的常见 AI 味页面，再用“创意方向、规范检查、批评打磨”三轮完成 after，并以 17 条静态门禁和 8 条人工验收项留下证据。截图命令复用本机已安装的 Python Playwright。
+
+> **English summary:** Reproducible UI quality gates with before/after evidence and a reusable Codex Skill.
 
 > 来源与边界：三轮方法受[抖音视频 7662366605573164326](https://www.douyin.com/video/7662366605573164326)启发，并结合 WCAG 与通用 Web 平台规则独立实现。仓库未复制视频素材或已安装的第三方 Skill；详见 [ATTRIBUTION.md](./ATTRIBUTION.md)。
 
