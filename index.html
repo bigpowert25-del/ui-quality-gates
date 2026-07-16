@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="可运行、可对照、可重复验收的 UI 质量门禁实验台。" />
+    <title>UI Gate Lab - Before / After</title>
+    <link rel="stylesheet" href="./lab.css" />
+    <script src="./lab.js" defer></script>
+  </head>
+  <body>
+    <header class="lab-header">
+      <a class="lab-brand" href="#top">UI Gate Lab</a>
+      <nav aria-label="实验台导航">
+        <a href="#compare">双版对照</a>
+        <a href="#rounds">三轮改进</a>
+        <a href="#evidence">门禁证据</a>
+      </nav>
+      <a class="doc-link" href="./README.md">README</a>
+    </header>
+
+    <main id="top">
+      <section class="lab-hero" aria-labelledby="lab-title">
+        <div class="hero-statement">
+          <p class="kicker">REPEATABLE UI REVIEW</p>
+          <h1 id="lab-title">审美不入库。<br />证据才入库。</h1>
+          <p>同一份需求，先展示常见 AI 模板，再用三轮方法把问题变成可执行门禁。</p>
+          <div class="hero-actions">
+            <button id="run-gate" type="button">重新运行门禁</button>
+            <a href="#compare">查看对照</a>
+          </div>
+        </div>
+
+        <div class="score-board" aria-live="polite">
+          <div class="score-heading">
+            <span>当前判定</span>
+            <strong id="run-status">证据已载入</strong>
+          </div>
+          <div class="score-pair">
+            <article class="score before-score">
+              <span>BEFORE</span>
+              <strong><b id="before-passed">-</b><small id="before-total">/ -</small></strong>
+              <p id="before-failed">等待结果</p>
+            </article>
+            <article class="score after-score">
+              <span>AFTER</span>
+              <strong><b id="after-passed">-</b><small id="after-total">/ -</small></strong>
+              <p id="after-failed">等待结果</p>
+            </article>
+          </div>
+          <div class="threshold">
+            <span>准入条件</span>
+            <code>after.failed === 0</code>
+          </div>
+        </div>
+      </section>
+
+      <section class="compare-section" id="compare" aria-labelledby="compare-title">
+        <div class="section-heading">
+          <h2 id="compare-title">同一目标，两种结果。</h2>
+          <p>左侧故意保留模板味与规范缺陷，右侧对应每一条修复。预览是真实页面，不是静态示意图。</p>
+        </div>
+
+        <div class="preview-grid">
+          <article class="preview-panel is-before">
+            <header>
+              <div>
+                <span>故意失败样例</span>
+                <strong>常见 AI 味页面</strong>
+              </div>
+              <a href="./before/" target="_blank" rel="noreferrer">单独打开</a>
+            </header>
+            <iframe src="./before/" title="改进前页面预览" loading="eager"></iframe>
+          </article>
+
+          <article class="preview-panel is-after">
+            <header>
+              <div>
+                <span>三轮改进结果</span>
+                <strong>证据优先工作台</strong>
+              </div>
+              <a href="./after/" target="_blank" rel="noreferrer">单独打开</a>
+            </header>
+            <iframe src="./after/" title="改进后页面预览" loading="eager"></iframe>
+          </article>
+        </div>
+      </section>
+
+      <section class="rounds-section" id="rounds" aria-labelledby="rounds-title">
+        <div class="rounds-intro">
+          <h2 id="rounds-title">三轮不是三个 Skill 名字。</h2>
+          <p>顺序决定质量。创意先解决“像谁”，规范再解决“能否用”，批评最后解决“还有什么多余”。</p>
+        </div>
+
+        <ol class="rounds-list">
+          <li>
+            <span>创意方向</span>
+            <div>
+              <strong>从模板中抽身</strong>
+              <p>锁定开发者审查工具的受众与高对比编辑式语言，设置变化度 7、动效 4、密度 6。</p>
+            </div>
+            <code>C01-C04</code>
+          </li>
+          <li>
+            <span>规范检查</span>
+            <div>
+              <strong>把风险写成规则</strong>
+              <p>对语义、表单、焦点、减弱动效、视口、响应式、对比度与文档元数据做静态检查。</p>
+            </div>
+            <code>S01-S08</code>
+          </li>
+          <li>
+            <span>批评打磨</span>
+            <div>
+              <strong>逐项删除与统一</strong>
+              <p>清除滚动提示、假精确数字、长破折号、散落圆角与高成本动效。</p>
+            </div>
+            <code>P01-P05</code>
+          </li>
+        </ol>
+      </section>
+
+      <section class="evidence-section" id="evidence" aria-labelledby="evidence-title">
+        <div class="section-heading evidence-heading">
+          <h2 id="evidence-title">17 条门禁，逐条有证据。</h2>
+          <p>结果由 <code>npm run check</code> 生成。自动检查只覆盖可机械判定的部分，剩余体验问题进入人工脚本。</p>
+        </div>
+        <div class="evidence-meta">
+          <span id="generated-time">读取检查结果中</span>
+          <a href="./artifacts/gate-results.json">查看 JSON</a>
+        </div>
+        <div class="gate-list" id="gate-list" aria-live="polite"></div>
+      </section>
+
+      <section class="manual-section" aria-labelledby="manual-title">
+        <div>
+          <h2 id="manual-title">机器不替你看完最后一眼。</h2>
+          <p>以下项目需要在真实浏览器里验收。勾选状态保存在当前浏览器，不会伪装成自动通过。</p>
+          <code>npm run qa:manual</code>
+        </div>
+        <div class="manual-list" id="manual-list">
+          <label><input type="checkbox" value="M01" /> <span><b>桌面首屏</b> 1440 x 900 内看见标题、主动作与控制台。</span></label>
+          <label><input type="checkbox" value="M02" /> <span><b>移动端回退</b> 390 x 844 无横向滚动，内容转为单栏。</span></label>
+          <label><input type="checkbox" value="M03" /> <span><b>纯键盘路径</b> 焦点顺序正确，所有动作可触发。</span></label>
+          <label><input type="checkbox" value="M04" /> <span><b>减弱动效</b> 系统开启后没有非必要入场运动。</span></label>
+          <label><input type="checkbox" value="M05" /> <span><b>明暗模式</b> 层级、正文与按钮在两种模式下清晰。</span></label>
+          <label><input type="checkbox" value="M06" /> <span><b>状态闭环</b> 三轮切换和表单四种结果都正确。</span></label>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p>方法来源于研究文档第 9 节，并结合当前设计 Skill 与本地静态检查落地。</p>
+      <a href="https://www.douyin.com/video/7662366605573164326" rel="noreferrer">抖音来源</a>
+    </footer>
+  </body>
+</html>

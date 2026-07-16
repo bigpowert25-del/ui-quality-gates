@@ -1,0 +1,12 @@
+{
+  "status": "pass",
+  "created_at": "2026-07-15T06:04:38.456Z",
+  "source": "after",
+  "failure_reason": null,
+  "summary": {
+    "files": 3,
+    "errors": 0,
+    "warnings": 0
+  },
+  "issues": []
+}

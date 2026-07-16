@@ -1,0 +1,55 @@
+UI QUALITY GATE
+before  1/17  failed 16
+after   17/17  failed 0
+
+C01 创意方向 文案具体，不使用 AI 营销口癖
+  before FAIL 发现空泛词“NEXT-GEN”。
+  after  PASS 没有命中 5 类高频 AI 营销口癖。
+C02 创意方向 配色有意图，不默认紫色发光
+  before FAIL 命中默认紫色/发光色值 #8b5cf6。
+  after  PASS 未使用默认 AI 紫色族。
+C03 创意方向 构图避开居中 Hero 加三等分卡片
+  before FAIL 同时出现居中 Hero 与三等分卡片模板。
+  after  PASS 核心构图没有落入居中 Hero 加三等分卡片模板。
+C04 创意方向 强调色由语义令牌统一管理
+  before FAIL 缺少 --accent 或 --accent-ink 语义令牌。
+  after  PASS 强调色与其前景色均由语义令牌管理。
+S01 规范检查 可点击动作使用语义元素
+  before FAIL 发现用 div/span 模拟的按钮。
+  after  PASS 动作使用 button 或 a，可被键盘与辅助技术识别。
+S02 规范检查 表单输入具有显式标签
+  before FAIL 1 个输入缺少显式 label 或可关联 id。
+  after  PASS 1 个输入都有显式 label。
+S03 规范检查 键盘焦点清晰可见
+  before FAIL 未定义 :focus-visible 样式。
+  after  PASS 定义了 :focus-visible 样式。
+S04 规范检查 动效尊重减弱动效偏好
+  before FAIL 存在动效，但没有减弱动效降级。
+  after  PASS 存在 prefers-reduced-motion 降级。
+S05 规范检查 全高区域使用稳定视口单位
+  before FAIL 应以 100dvh 替换 100vh，并避免固定全高。
+  after  PASS 使用 100dvh，未使用不稳定的 100vh。
+S06 规范检查 高变化布局具有移动端回退
+  before FAIL 没有发现明确的移动端布局回退。
+  after  PASS 存在明确的窄屏单列/收缩规则。
+S07 规范检查 主按钮对比度达到 WCAG AA
+  before FAIL 无法从语义令牌计算按钮对比度。
+  after  PASS 主按钮对比度 6.85:1。
+S08 规范检查 文档基础元数据完整
+  before PASS 包含 lang、viewport 与可读 title。
+  after  PASS 包含 lang、viewport 与可读 title。
+P01 批评打磨 可见文案不使用长破折号
+  before FAIL 可见文案包含长破折号或短破折号。
+  after  PASS 可见文案没有长破折号或短破折号。
+P02 批评打磨 不提示用户如何滚动
+  before FAIL 发现多余的滚动提示。
+  after  PASS 没有装饰性滚动提示。
+P03 批评打磨 不使用无来源的假精确数字
+  before FAIL 发现无来源的营销精确数字。
+  after  PASS 没有无来源的营销精确数字。
+P04 批评打磨 圆角系统有一致规则
+  before FAIL 圆角值散落，缺少面板/控件的统一令牌。
+  after  PASS 面板与控件使用两级文档化圆角令牌。
+P05 批评打磨 动效只修改合成友好属性
+  before FAIL 发现 transition: all，变化范围不可控。
+  after  PASS 动效只修改 transform/opacity，过渡属性逐项声明。

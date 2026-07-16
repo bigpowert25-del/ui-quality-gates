@@ -1,0 +1,600 @@
+{
+  "generatedAt": "2026-07-16T00:50:33.329Z",
+  "method": [
+    "创意方向",
+    "规范检查",
+    "批评打磨"
+  ],
+  "summary": {
+    "total": 17,
+    "before": {
+      "passed": 1,
+      "failed": 16
+    },
+    "after": {
+      "passed": 17,
+      "failed": 0
+    }
+  },
+  "targets": {
+    "before": {
+      "file": "before/index.html",
+      "passed": 1,
+      "failed": 16,
+      "total": 17,
+      "checks": [
+        {
+          "id": "C01",
+          "round": "创意方向",
+          "title": "文案具体，不使用 AI 营销口癖",
+          "pass": false,
+          "detail": "发现空泛词“NEXT-GEN”。"
+        },
+        {
+          "id": "C02",
+          "round": "创意方向",
+          "title": "配色有意图，不默认紫色发光",
+          "pass": false,
+          "detail": "命中默认紫色/发光色值 #8b5cf6。"
+        },
+        {
+          "id": "C03",
+          "round": "创意方向",
+          "title": "构图避开居中 Hero 加三等分卡片",
+          "pass": false,
+          "detail": "同时出现居中 Hero 与三等分卡片模板。"
+        },
+        {
+          "id": "C04",
+          "round": "创意方向",
+          "title": "强调色由语义令牌统一管理",
+          "pass": false,
+          "detail": "缺少 --accent 或 --accent-ink 语义令牌。"
+        },
+        {
+          "id": "S01",
+          "round": "规范检查",
+          "title": "可点击动作使用语义元素",
+          "pass": false,
+          "detail": "发现用 div/span 模拟的按钮。"
+        },
+        {
+          "id": "S02",
+          "round": "规范检查",
+          "title": "表单输入具有显式标签",
+          "pass": false,
+          "detail": "1 个输入缺少显式 label 或可关联 id。"
+        },
+        {
+          "id": "S03",
+          "round": "规范检查",
+          "title": "键盘焦点清晰可见",
+          "pass": false,
+          "detail": "未定义 :focus-visible 样式。"
+        },
+        {
+          "id": "S04",
+          "round": "规范检查",
+          "title": "动效尊重减弱动效偏好",
+          "pass": false,
+          "detail": "存在动效，但没有减弱动效降级。"
+        },
+        {
+          "id": "S05",
+          "round": "规范检查",
+          "title": "全高区域使用稳定视口单位",
+          "pass": false,
+          "detail": "应以 100dvh 替换 100vh，并避免固定全高。"
+        },
+        {
+          "id": "S06",
+          "round": "规范检查",
+          "title": "高变化布局具有移动端回退",
+          "pass": false,
+          "detail": "没有发现明确的移动端布局回退。"
+        },
+        {
+          "id": "S07",
+          "round": "规范检查",
+          "title": "主按钮对比度达到 WCAG AA",
+          "pass": false,
+          "detail": "无法从语义令牌计算按钮对比度。"
+        },
+        {
+          "id": "S08",
+          "round": "规范检查",
+          "title": "文档基础元数据完整",
+          "pass": true,
+          "detail": "包含 lang、viewport 与可读 title。"
+        },
+        {
+          "id": "P01",
+          "round": "批评打磨",
+          "title": "可见文案不使用长破折号",
+          "pass": false,
+          "detail": "可见文案包含长破折号或短破折号。"
+        },
+        {
+          "id": "P02",
+          "round": "批评打磨",
+          "title": "不提示用户如何滚动",
+          "pass": false,
+          "detail": "发现多余的滚动提示。"
+        },
+        {
+          "id": "P03",
+          "round": "批评打磨",
+          "title": "不使用无来源的假精确数字",
+          "pass": false,
+          "detail": "发现无来源的营销精确数字。"
+        },
+        {
+          "id": "P04",
+          "round": "批评打磨",
+          "title": "圆角系统有一致规则",
+          "pass": false,
+          "detail": "圆角值散落，缺少面板/控件的统一令牌。"
+        },
+        {
+          "id": "P05",
+          "round": "批评打磨",
+          "title": "动效只修改合成友好属性",
+          "pass": false,
+          "detail": "发现 transition: all，变化范围不可控。"
+        }
+      ]
+    },
+    "after": {
+      "file": "after/index.html",
+      "passed": 17,
+      "failed": 0,
+      "total": 17,
+      "checks": [
+        {
+          "id": "C01",
+          "round": "创意方向",
+          "title": "文案具体，不使用 AI 营销口癖",
+          "pass": true,
+          "detail": "没有命中 5 类高频 AI 营销口癖。"
+        },
+        {
+          "id": "C02",
+          "round": "创意方向",
+          "title": "配色有意图，不默认紫色发光",
+          "pass": true,
+          "detail": "未使用默认 AI 紫色族。"
+        },
+        {
+          "id": "C03",
+          "round": "创意方向",
+          "title": "构图避开居中 Hero 加三等分卡片",
+          "pass": true,
+          "detail": "核心构图没有落入居中 Hero 加三等分卡片模板。"
+        },
+        {
+          "id": "C04",
+          "round": "创意方向",
+          "title": "强调色由语义令牌统一管理",
+          "pass": true,
+          "detail": "强调色与其前景色均由语义令牌管理。"
+        },
+        {
+          "id": "S01",
+          "round": "规范检查",
+          "title": "可点击动作使用语义元素",
+          "pass": true,
+          "detail": "动作使用 button 或 a，可被键盘与辅助技术识别。"
+        },
+        {
+          "id": "S02",
+          "round": "规范检查",
+          "title": "表单输入具有显式标签",
+          "pass": true,
+          "detail": "1 个输入都有显式 label。"
+        },
+        {
+          "id": "S03",
+          "round": "规范检查",
+          "title": "键盘焦点清晰可见",
+          "pass": true,
+          "detail": "定义了 :focus-visible 样式。"
+        },
+        {
+          "id": "S04",
+          "round": "规范检查",
+          "title": "动效尊重减弱动效偏好",
+          "pass": true,
+          "detail": "存在 prefers-reduced-motion 降级。"
+        },
+        {
+          "id": "S05",
+          "round": "规范检查",
+          "title": "全高区域使用稳定视口单位",
+          "pass": true,
+          "detail": "使用 100dvh，未使用不稳定的 100vh。"
+        },
+        {
+          "id": "S06",
+          "round": "规范检查",
+          "title": "高变化布局具有移动端回退",
+          "pass": true,
+          "detail": "存在明确的窄屏单列/收缩规则。"
+        },
+        {
+          "id": "S07",
+          "round": "规范检查",
+          "title": "主按钮对比度达到 WCAG AA",
+          "pass": true,
+          "detail": "主按钮对比度 6.85:1。"
+        },
+        {
+          "id": "S08",
+          "round": "规范检查",
+          "title": "文档基础元数据完整",
+          "pass": true,
+          "detail": "包含 lang、viewport 与可读 title。"
+        },
+        {
+          "id": "P01",
+          "round": "批评打磨",
+          "title": "可见文案不使用长破折号",
+          "pass": true,
+          "detail": "可见文案没有长破折号或短破折号。"
+        },
+        {
+          "id": "P02",
+          "round": "批评打磨",
+          "title": "不提示用户如何滚动",
+          "pass": true,
+          "detail": "没有装饰性滚动提示。"
+        },
+        {
+          "id": "P03",
+          "round": "批评打磨",
+          "title": "不使用无来源的假精确数字",
+          "pass": true,
+          "detail": "没有无来源的营销精确数字。"
+        },
+        {
+          "id": "P04",
+          "round": "批评打磨",
+          "title": "圆角系统有一致规则",
+          "pass": true,
+          "detail": "面板与控件使用两级文档化圆角令牌。"
+        },
+        {
+          "id": "P05",
+          "round": "批评打磨",
+          "title": "动效只修改合成友好属性",
+          "pass": true,
+          "detail": "动效只修改 transform/opacity，过渡属性逐项声明。"
+        }
+      ]
+    }
+  },
+  "comparisons": [
+    {
+      "id": "C01",
+      "round": "创意方向",
+      "title": "文案具体，不使用 AI 营销口癖",
+      "before": {
+        "id": "C01",
+        "round": "创意方向",
+        "title": "文案具体，不使用 AI 营销口癖",
+        "pass": false,
+        "detail": "发现空泛词“NEXT-GEN”。"
+      },
+      "after": {
+        "id": "C01",
+        "round": "创意方向",
+        "title": "文案具体，不使用 AI 营销口癖",
+        "pass": true,
+        "detail": "没有命中 5 类高频 AI 营销口癖。"
+      }
+    },
+    {
+      "id": "C02",
+      "round": "创意方向",
+      "title": "配色有意图，不默认紫色发光",
+      "before": {
+        "id": "C02",
+        "round": "创意方向",
+        "title": "配色有意图，不默认紫色发光",
+        "pass": false,
+        "detail": "命中默认紫色/发光色值 #8b5cf6。"
+      },
+      "after": {
+        "id": "C02",
+        "round": "创意方向",
+        "title": "配色有意图，不默认紫色发光",
+        "pass": true,
+        "detail": "未使用默认 AI 紫色族。"
+      }
+    },
+    {
+      "id": "C03",
+      "round": "创意方向",
+      "title": "构图避开居中 Hero 加三等分卡片",
+      "before": {
+        "id": "C03",
+        "round": "创意方向",
+        "title": "构图避开居中 Hero 加三等分卡片",
+        "pass": false,
+        "detail": "同时出现居中 Hero 与三等分卡片模板。"
+      },
+      "after": {
+        "id": "C03",
+        "round": "创意方向",
+        "title": "构图避开居中 Hero 加三等分卡片",
+        "pass": true,
+        "detail": "核心构图没有落入居中 Hero 加三等分卡片模板。"
+      }
+    },
+    {
+      "id": "C04",
+      "round": "创意方向",
+      "title": "强调色由语义令牌统一管理",
+      "before": {
+        "id": "C04",
+        "round": "创意方向",
+        "title": "强调色由语义令牌统一管理",
+        "pass": false,
+        "detail": "缺少 --accent 或 --accent-ink 语义令牌。"
+      },
+      "after": {
+        "id": "C04",
+        "round": "创意方向",
+        "title": "强调色由语义令牌统一管理",
+        "pass": true,
+        "detail": "强调色与其前景色均由语义令牌管理。"
+      }
+    },
+    {
+      "id": "S01",
+      "round": "规范检查",
+      "title": "可点击动作使用语义元素",
+      "before": {
+        "id": "S01",
+        "round": "规范检查",
+        "title": "可点击动作使用语义元素",
+        "pass": false,
+        "detail": "发现用 div/span 模拟的按钮。"
+      },
+      "after": {
+        "id": "S01",
+        "round": "规范检查",
+        "title": "可点击动作使用语义元素",
+        "pass": true,
+        "detail": "动作使用 button 或 a，可被键盘与辅助技术识别。"
+      }
+    },
+    {
+      "id": "S02",
+      "round": "规范检查",
+      "title": "表单输入具有显式标签",
+      "before": {
+        "id": "S02",
+        "round": "规范检查",
+        "title": "表单输入具有显式标签",
+        "pass": false,
+        "detail": "1 个输入缺少显式 label 或可关联 id。"
+      },
+      "after": {
+        "id": "S02",
+        "round": "规范检查",
+        "title": "表单输入具有显式标签",
+        "pass": true,
+        "detail": "1 个输入都有显式 label。"
+      }
+    },
+    {
+      "id": "S03",
+      "round": "规范检查",
+      "title": "键盘焦点清晰可见",
+      "before": {
+        "id": "S03",
+        "round": "规范检查",
+        "title": "键盘焦点清晰可见",
+        "pass": false,
+        "detail": "未定义 :focus-visible 样式。"
+      },
+      "after": {
+        "id": "S03",
+        "round": "规范检查",
+        "title": "键盘焦点清晰可见",
+        "pass": true,
+        "detail": "定义了 :focus-visible 样式。"
+      }
+    },
+    {
+      "id": "S04",
+      "round": "规范检查",
+      "title": "动效尊重减弱动效偏好",
+      "before": {
+        "id": "S04",
+        "round": "规范检查",
+        "title": "动效尊重减弱动效偏好",
+        "pass": false,
+        "detail": "存在动效，但没有减弱动效降级。"
+      },
+      "after": {
+        "id": "S04",
+        "round": "规范检查",
+        "title": "动效尊重减弱动效偏好",
+        "pass": true,
+        "detail": "存在 prefers-reduced-motion 降级。"
+      }
+    },
+    {
+      "id": "S05",
+      "round": "规范检查",
+      "title": "全高区域使用稳定视口单位",
+      "before": {
+        "id": "S05",
+        "round": "规范检查",
+        "title": "全高区域使用稳定视口单位",
+        "pass": false,
+        "detail": "应以 100dvh 替换 100vh，并避免固定全高。"
+      },
+      "after": {
+        "id": "S05",
+        "round": "规范检查",
+        "title": "全高区域使用稳定视口单位",
+        "pass": true,
+        "detail": "使用 100dvh，未使用不稳定的 100vh。"
+      }
+    },
+    {
+      "id": "S06",
+      "round": "规范检查",
+      "title": "高变化布局具有移动端回退",
+      "before": {
+        "id": "S06",
+        "round": "规范检查",
+        "title": "高变化布局具有移动端回退",
+        "pass": false,
+        "detail": "没有发现明确的移动端布局回退。"
+      },
+      "after": {
+        "id": "S06",
+        "round": "规范检查",
+        "title": "高变化布局具有移动端回退",
+        "pass": true,
+        "detail": "存在明确的窄屏单列/收缩规则。"
+      }
+    },
+    {
+      "id": "S07",
+      "round": "规范检查",
+      "title": "主按钮对比度达到 WCAG AA",
+      "before": {
+        "id": "S07",
+        "round": "规范检查",
+        "title": "主按钮对比度达到 WCAG AA",
+        "pass": false,
+        "detail": "无法从语义令牌计算按钮对比度。"
+      },
+      "after": {
+        "id": "S07",
+        "round": "规范检查",
+        "title": "主按钮对比度达到 WCAG AA",
+        "pass": true,
+        "detail": "主按钮对比度 6.85:1。"
+      }
+    },
+    {
+      "id": "S08",
+      "round": "规范检查",
+      "title": "文档基础元数据完整",
+      "before": {
+        "id": "S08",
+        "round": "规范检查",
+        "title": "文档基础元数据完整",
+        "pass": true,
+        "detail": "包含 lang、viewport 与可读 title。"
+      },
+      "after": {
+        "id": "S08",
+        "round": "规范检查",
+        "title": "文档基础元数据完整",
+        "pass": true,
+        "detail": "包含 lang、viewport 与可读 title。"
+      }
+    },
+    {
+      "id": "P01",
+      "round": "批评打磨",
+      "title": "可见文案不使用长破折号",
+      "before": {
+        "id": "P01",
+        "round": "批评打磨",
+        "title": "可见文案不使用长破折号",
+        "pass": false,
+        "detail": "可见文案包含长破折号或短破折号。"
+      },
+      "after": {
+        "id": "P01",
+        "round": "批评打磨",
+        "title": "可见文案不使用长破折号",
+        "pass": true,
+        "detail": "可见文案没有长破折号或短破折号。"
+      }
+    },
+    {
+      "id": "P02",
+      "round": "批评打磨",
+      "title": "不提示用户如何滚动",
+      "before": {
+        "id": "P02",
+        "round": "批评打磨",
+        "title": "不提示用户如何滚动",
+        "pass": false,
+        "detail": "发现多余的滚动提示。"
+      },
+      "after": {
+        "id": "P02",
+        "round": "批评打磨",
+        "title": "不提示用户如何滚动",
+        "pass": true,
+        "detail": "没有装饰性滚动提示。"
+      }
+    },
+    {
+      "id": "P03",
+      "round": "批评打磨",
+      "title": "不使用无来源的假精确数字",
+      "before": {
+        "id": "P03",
+        "round": "批评打磨",
+        "title": "不使用无来源的假精确数字",
+        "pass": false,
+        "detail": "发现无来源的营销精确数字。"
+      },
+      "after": {
+        "id": "P03",
+        "round": "批评打磨",
+        "title": "不使用无来源的假精确数字",
+        "pass": true,
+        "detail": "没有无来源的营销精确数字。"
+      }
+    },
+    {
+      "id": "P04",
+      "round": "批评打磨",
+      "title": "圆角系统有一致规则",
+      "before": {
+        "id": "P04",
+        "round": "批评打磨",
+        "title": "圆角系统有一致规则",
+        "pass": false,
+        "detail": "圆角值散落，缺少面板/控件的统一令牌。"
+      },
+      "after": {
+        "id": "P04",
+        "round": "批评打磨",
+        "title": "圆角系统有一致规则",
+        "pass": true,
+        "detail": "面板与控件使用两级文档化圆角令牌。"
+      }
+    },
+    {
+      "id": "P05",
+      "round": "批评打磨",
+      "title": "动效只修改合成友好属性",
+      "before": {
+        "id": "P05",
+        "round": "批评打磨",
+        "title": "动效只修改合成友好属性",
+        "pass": false,
+        "detail": "发现 transition: all，变化范围不可控。"
+      },
+      "after": {
+        "id": "P05",
+        "round": "批评打磨",
+        "title": "动效只修改合成友好属性",
+        "pass": true,
+        "detail": "动效只修改 transform/opacity，过渡属性逐项声明。"
+      }
+    }
+  ]
+}

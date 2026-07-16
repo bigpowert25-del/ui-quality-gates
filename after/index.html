@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="把创意方向、规范检查与设计批评变成可重复执行的 UI 门禁。" />
+    <title>Proofbench - UI 质量门禁</title>
+    <link rel="stylesheet" href="./styles.css" />
+    <script src="./app.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="Proofbench 首页">Proofbench</a>
+      <nav aria-label="主导航">
+        <a href="#method">三轮方法</a>
+        <a href="#evidence">验证证据</a>
+      </nav>
+      <a class="header-action" href="../index.html#evidence">查看证据</a>
+    </header>
+
+    <main id="top">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="eyebrow">UI QUALITY GATE</p>
+          <h1 id="hero-title">把“好看”变成可验证的证据。</h1>
+          <p class="hero-intro">先定方向，再查规范，最后用批评收口。每次提交都能复跑。</p>
+          <a class="primary-action" href="#method">查看三轮</a>
+        </div>
+
+        <div class="gate-console" aria-label="可交互的三轮门禁演示">
+          <div class="console-heading">
+            <div>
+              <span>当前样例</span>
+              <strong>after/index.html</strong>
+            </div>
+            <output id="live-score" aria-live="polite">17 / 17</output>
+          </div>
+
+          <div class="round-switcher" role="group" aria-label="选择改进轮次">
+            <button class="round-button is-active" type="button" data-round="direction" aria-pressed="true">创意方向</button>
+            <button class="round-button" type="button" data-round="standards" aria-pressed="false">规范检查</button>
+            <button class="round-button" type="button" data-round="critique" aria-pressed="false">批评打磨</button>
+          </div>
+
+          <section class="round-detail" aria-live="polite">
+            <p class="detail-label">发现</p>
+            <h2 id="round-title">页面没有立场，只有模板。</h2>
+            <p id="round-copy">移除紫色渐变、居中大标题和三等分卡片，改成证据优先的非对称工作台。</p>
+            <dl>
+              <div>
+                <dt>动作</dt>
+                <dd id="round-action">锁定单一钴蓝强调色与双栏叙事</dd>
+              </div>
+              <div>
+                <dt>证据</dt>
+                <dd id="round-proof">4 项创意门禁通过</dd>
+              </div>
+            </dl>
+          </section>
+        </div>
+      </section>
+
+      <section class="method" id="method" aria-labelledby="method-title">
+        <div class="section-copy">
+          <h2 id="method-title">三种判断，按顺序发生。</h2>
+          <p>创意轮决定页面为何不同。规范轮确认它能用。批评轮删掉最后的自我感动。</p>
+        </div>
+        <ol class="method-list">
+          <li>
+            <span>创意方向</span>
+            <strong>先建立立场</strong>
+            <p>明确受众、气质、变化度、动效与密度，再决定布局。</p>
+          </li>
+          <li>
+            <span>规范检查</span>
+            <strong>把风险变成规则</strong>
+            <p>语义、标签、焦点、对比度、响应式和减弱动效可以自动复查。</p>
+          </li>
+          <li>
+            <span>批评打磨</span>
+            <strong>删除设计口癖</strong>
+            <p>逐字复读文案，统一圆角，删掉滚动提示、假精确数字和装饰动效。</p>
+          </li>
+        </ol>
+      </section>
+
+      <section class="evidence" id="evidence" aria-labelledby="evidence-title">
+        <div>
+          <h2 id="evidence-title">一条可复制的准入线。</h2>
+          <p>输入页面路径，体验空值、检查中与完成三种真实状态。</p>
+        </div>
+        <form id="gate-form" novalidate>
+          <label for="target-path">交付路径</label>
+          <div class="field-row">
+            <input id="target-path" name="target" value="after/" autocomplete="off" aria-describedby="target-help gate-message" />
+            <button type="submit">检查路径</button>
+          </div>
+          <small id="target-help">本演示只接受 before/ 或 after/。</small>
+          <p class="form-message" id="gate-message" aria-live="polite">等待检查。</p>
+        </form>
+        <div class="command-block" aria-label="自动验收命令">
+          <span>自动验收</span>
+          <code>npm run verify</code>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p>从一次审美争论，变成一组可复跑的门禁。</p>
+      <a href="https://www.douyin.com/video/7662366605573164326" rel="noreferrer">查看研究来源</a>
+    </footer>
+  </body>
+</html>

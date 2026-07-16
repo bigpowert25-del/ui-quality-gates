@@ -1,0 +1,139 @@
+{
+  "status": "fail",
+  "created_at": "2026-07-15T06:04:39.081Z",
+  "source": "before",
+  "failure_reason": "5 error gate(s) failed",
+  "summary": {
+    "files": 2,
+    "errors": 5,
+    "warnings": 9
+  },
+  "issues": [
+    {
+      "id": "C01",
+      "severity": "warning",
+      "title": "Generic AI marketing copy",
+      "file": "index.html",
+      "line": 23,
+      "evidence": "NEXT-GEN",
+      "why": "Replace generic claims with concrete product behavior unless this is quoted source material."
+    },
+    {
+      "id": "C02",
+      "severity": "warning",
+      "title": "Default purple glow pattern",
+      "file": "styles.css",
+      "line": 51,
+      "evidence": "#8b5cf6",
+      "why": "Confirm this is intentional brand language, not an unexamined AI default."
+    },
+    {
+      "id": "C03",
+      "severity": "warning",
+      "title": "Centered Hero plus equal three-card grid",
+      "file": "styles.css",
+      "line": 60,
+      "evidence": ".hero { height: 100vh; display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 140px 24px 44px; overflow: hidden; text-align: center",
+      "why": "Recheck hierarchy and composition; keep only when the art direction explicitly calls for it."
+    },
+    {
+      "id": "S01",
+      "severity": "error",
+      "title": "Generic element used as an action",
+      "file": "index.html",
+      "line": 18,
+      "evidence": "<div class=\"fake-button\">",
+      "why": "Use a semantic button or link so keyboard and assistive technology can identify the action."
+    },
+    {
+      "id": "S02",
+      "severity": "error",
+      "title": "Input is missing a programmatic label",
+      "file": "index.html",
+      "line": 69,
+      "evidence": "<input type=\"email\" placeholder=\"Enter your email\" />",
+      "why": "Add a label/for pair or an appropriate ARIA label. Placeholder text is not a label."
+    },
+    {
+      "id": "S03",
+      "severity": "error",
+      "title": "No visible keyboard focus rule",
+      "file": null,
+      "line": null,
+      "evidence": ":focus-visible not found",
+      "why": "Define a clear focus-visible style or document the design-system implementation."
+    },
+    {
+      "id": "S04",
+      "severity": "error",
+      "title": "Motion has no reduced-motion fallback",
+      "file": null,
+      "line": null,
+      "evidence": "animation found without prefers-reduced-motion",
+      "why": "Disable or simplify non-essential motion for users who request reduced motion."
+    },
+    {
+      "id": "S05",
+      "severity": "warning",
+      "title": "Unstable 100vh full-height rule",
+      "file": "styles.css",
+      "line": 61,
+      "evidence": "height: 100vh",
+      "why": "Use dynamic viewport units or avoid fixed full height on mobile browsers."
+    },
+    {
+      "id": "S06",
+      "severity": "error",
+      "title": "Multi-column layout has no narrow-screen rule",
+      "file": null,
+      "line": null,
+      "evidence": "3/4-column grid without max-width media query",
+      "why": "Add an explicit mobile collapse for high-variance grids."
+    },
+    {
+      "id": "P01",
+      "severity": "warning",
+      "title": "Long dash appears in visible markup",
+      "file": "index.html",
+      "line": 25,
+      "evidence": "—",
+      "why": "Review whether punctuation is replacing sentence logic. Preserve it when editorial voice requires it."
+    },
+    {
+      "id": "P02",
+      "severity": "warning",
+      "title": "Decorative scroll instruction",
+      "file": "index.html",
+      "line": 41,
+      "evidence": "Scroll to",
+      "why": "Remove normal scroll instructions unless the interaction is genuinely non-standard."
+    },
+    {
+      "id": "P03",
+      "severity": "warning",
+      "title": "Potentially unsupported precise metric",
+      "file": "index.html",
+      "line": 61,
+      "evidence": "99.99%",
+      "why": "Verify the source or label the value as sample data."
+    },
+    {
+      "id": "P05",
+      "severity": "warning",
+      "title": "Unbounded CSS transition",
+      "file": "styles.css",
+      "line": 45,
+      "evidence": "transition: all",
+      "why": "Declare the exact properties that transition."
+    },
+    {
+      "id": "P04",
+      "severity": "warning",
+      "title": "Scattered radius values",
+      "file": null,
+      "line": null,
+      "evidence": "999px, 24px, 12px, 42px, 8px",
+      "why": "Document a small radius system and apply semantic tokens."
+    }
+  ]
+}

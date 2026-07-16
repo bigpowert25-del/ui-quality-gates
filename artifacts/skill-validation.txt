@@ -1,0 +1,25 @@
+AUDIT UI QUALITY SKILL VALIDATION
+
+Package: skill/audit-ui-quality
+Structure: PASS (official quick_validate.py: Skill is valid!)
+Implicit invocation policy: PASS (allow_implicit_invocation: true)
+Chinese intent triggers: PASS
+Audit/change authorization boundary: PASS
+Negative trigger boundary: PASS
+Placeholder/TODO scan: PASS
+
+Scanner sample: before/
+files: 2
+errors: 5
+warnings: 9
+strict exit: 1 (expected rejection)
+
+Scanner sample: after/
+files: 3
+errors: 0
+warnings: 0
+strict exit: 0 (expected pass)
+
+Repository package validation: PASS (official quick_validate.py: Skill is valid!)
+Bundled scanner on after/: PASS (0 errors, 0 warnings)
+Installation: optional; copy the package to a supported personal Skill directory

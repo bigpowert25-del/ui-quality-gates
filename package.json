@@ -1,0 +1,17 @@
+{
+  "name": "ui-quality-gates-demo",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "A dependency-free before/after UI quality gate demonstration.",
+  "scripts": {
+    "start": "node scripts/serve.mjs",
+    "check": "node scripts/check-ui.mjs",
+    "verify": "node scripts/verify.mjs",
+    "qa:manual": "node scripts/manual-qa.mjs",
+    "capture": "python3 scripts/capture.py"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
